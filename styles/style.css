@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+
+
+html, body {
+  font-family: "Fira Sans", sans-serif;
+}
+
+
+
+/* create custom modal */
+#modal_container {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: end;
+  
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  
+
+}
+
+#modal_container.show {
+  pointer-events: auto;
+  opacity: 1;
+}
+
+#modal_content {
+width: 500px;
+height: 250px;
+margin-top: 80px;
+margin-right: 200px;
+background-color: white;
+border-radius: 20px;
+padding: 0px 20px;
+position: relative;
+display: flex ;
+flex-direction: column;
+justify-content: center;
+gap: 20px;
+align-items: center;
+
+}
+
+#close {
+  position: absolute;
+  top: 0px;
+  right: 14px;
+  font-size: 42px;
+  transform: rotate(45deg);
+  cursor: pointer;
+}
+
+
+
+/* donate modal */
+#donate_modal_container {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+
+
+}
+
+#donate_modal_container.show {
+  pointer-events: auto;
+  opacity: 1;
+}
+
+#donate_modal_content {
+  width: 500px;
+  height: 250px;
+  background-color: white;
+  border-radius: 20px;
+  padding: 0px 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+
+}
+
+#donate_close_modal {
+  position: absolute;
+  top: 0px;
+  right: 14px;
+  font-size: 42px;
+  transform: rotate(45deg);
+  cursor: pointer;
+}
+
+/* error */
+#error_container {
+  width: 100%;
+  height: 100%;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.5s ease;
+}
+
+#error_container.show {
+  pointer-events: auto;
+  opacity: 1;
+}
+
+#error_content{
+  width: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  border-radius: 9px;
+  gap: 10px;
+  padding: 30px 10px;
+  position: relative;
+}
+
+#nav_lists {
+  animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(500px);
+  }
+
+  to {
+    transform: translateX(0px);
+  }
+}
+
+/* media */
+
+@media (min-width: 768px) {
+  #nav_lists {
+    animation: none;
+  }
+}
+
+/* media */
+
+@media (max-width: 640px) {
+  #modal_content {
+      width: 300px;
+      margin-right: 0px;
+       }
+
+
+  #donate_modal_content {
+               width: 300px;
+             }
+
+                         #error_content {
+                           width: 400px;
+                                     }
+}
